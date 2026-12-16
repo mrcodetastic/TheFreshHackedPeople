@@ -1,0 +1,3 @@
+audit_id,system_id,actor_id,action_cd,access_ts_utc,source_ip,auth_method_cd,outcome_cd
+88101,10,SVC_GATE_AUTH,VERIFY_1TO1,2026-12-16T00:04:12Z,10.90.12.4,MTLS_CERT,SUCCESS
+88102,10,EMP_9042,AUDIT_EXPORT,2026-12-15T06:00:00Z,10.28.44.19,SSO_FIDO2,SUCCESS

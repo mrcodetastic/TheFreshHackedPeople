@@ -1,0 +1,4 @@
+verification_status_id,status_cd,status_desc,allow_proceed_flg
+1,VERIFIED,Identity Confirmed,true
+2,FAILED,Document Mismatch,false
+3,MANUAL_REV,Escalated to Compliance,false

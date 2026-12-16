@@ -1,0 +1,3 @@
+consent_id,purpose_id,subject_ref_hash,consent_status_cd,captured_ts_utc,expiry_ts_utc,withdrawal_ts_utc,collection_notice_ver
+41001,2,8c6976e5b5410415bde908bd4dee15df,GRANTED,2025-03-01T00:00:00Z,2027-03-01T00:00:00Z,NULL,BIO_NOT_v2.1
+41002,2,4e07408562bedb8b60ce05c1decfe3ad,WITHDRAWN,2025-04-10T01:12:00Z,2027-04-10T01:12:00Z,2026-09-14T03:00:00Z,BIO_NOT_v2.1

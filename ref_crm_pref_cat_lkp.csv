@@ -1,0 +1,3 @@
+preference_id,pref_cd,pref_name,pref_domain_cd,data_type_cd,default_val_txt,is_active_flg
+501,PREF_DELIV_WINDOW,Preferred Delivery Window,FULFILMENT,STRING,EVENING_18_21,true
+502,PREF_SUB_ALLOW,Allow Product Substitutions,FULFILMENT,BOOLEAN,true,true

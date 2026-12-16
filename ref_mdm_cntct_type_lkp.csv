@@ -1,0 +1,4 @@
+contact_type_id,contact_type_cd,contact_type_desc,channel_grp_cd,is_active_flg,display_order_num,created_ts_utc
+1,EMAIL_PERS,Personal Email Address,DIGITAL,true,1,2019-01-01T00:00:00Z
+2,MOB_PERS,Personal Mobile Phone,TELEPHONY,true,2,2019-01-01T00:00:00Z
+3,LAND_HOME,Home Landline,TELEPHONY,true,3,2019-01-01T00:00:00Z

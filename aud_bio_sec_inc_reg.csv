@@ -1,0 +1,2 @@
+incident_id,system_id,severity_cd,incident_ts_utc,detected_ts_utc,description_txt,nbd_notifiable_flg,status_cd,closed_ts_utc
+901,10,LOW,2026-05-04T02:11:00Z,2026-05-04T02:15:00Z,False rejection spike due to lobby glare,false,CLOSED,2026-05-05T04:00:00Z

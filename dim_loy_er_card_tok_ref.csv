@@ -1,0 +1,1 @@
+card_id,member_id,card_pan_masked,card_bin_cd,card_format_cd,card_status_cd,issued_dt,expiry_dt,wallet_token_flg,last_scanned_store_id,updated_ts_utc

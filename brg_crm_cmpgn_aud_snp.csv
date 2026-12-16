@@ -1,0 +1,3 @@
+audience_id,campaign_id,segment_id,target_size_cnt,control_grp_pct,suppression_rule_cd,snapshot_ts_utc,status_cd
+91021,30041,101,184200,5.00,STD_AU_SPAM_ACT,2026-11-28T14:00:00Z,LOCKED
+91022,30042,102,112450,5.00,STD_AU_SPAM_ACT,2026-12-08T14:00:00Z,LOCKED

@@ -1,0 +1,3 @@
+audit_id,employee_ref,target_sys_cd,action_cd,resource_id,access_ts_utc,source_ip_addr,mfa_verified_flg,outcome_cd
+9940182,9041,SFDC_CRM,VIEW_PII,CUST_44019283,2026-12-10T02:14:15Z,10.24.118.42,true,ALLOWED
+9940183,9042,SIEM_SPLUNK,EXPORT_LOG,AUD_20261215,2026-12-15T05:11:02Z,10.28.44.19,true,ALLOWED

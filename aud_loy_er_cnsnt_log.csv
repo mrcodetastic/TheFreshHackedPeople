@@ -1,0 +1,3 @@
+consent_id,member_id,consent_type_cd,consent_status_cd,version_num,captured_channel_cd,captured_ts_utc,ip_addr_hash,withdrawn_ts_utc
+6610291,20048192,PARTNER_DATA_SHARE,GRANTED,v4.2,APP_IOS,2024-03-01T00:01:05Z,9f86d081884c7d65,NULL
+6610292,20048193,PARTNER_DATA_SHARE,DECLINED,v4.2,WEB_AU,2024-05-12T08:19:44Z,4b227777d4dd1fc6,NULL

@@ -1,0 +1,3 @@
+delivery_address_id,delivery_id,address_ref,recipient_name,delivery_instr_txt,access_code_enc,suburb_name,state_cd,postcode
+820191,710291,7740112,[Redacted],"Leave by front gate, buzz #4",ENC_99182,Surry Hills,NSW,2010
+820192,710292,7740113,[Redacted]n,Hand to recipient only,NULL,Fitzroy,VIC,3065

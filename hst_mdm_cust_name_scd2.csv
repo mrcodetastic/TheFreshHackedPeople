@@ -1,0 +1,3 @@
+name_id,customer_id,name_type_cd,salutation_txt,given_name_txt,middle_name_txt,family_name_txt,preferred_name_txt,eff_from_dt,eff_to_dt,is_current_flg,src_sys_cd,updated_ts_utc
+90014421,44019283,LEGAL,[redacted],[redacted],[redacted],[redacted],[redacted],2021-03-14,9999-12-31,true,CRM_SFDC,2025-08-19T04:12:09Z
+90014422,44019284,LEGAL,[redacted],[redacted],[redacted],[redacted],[redacted],2022-11-02,9999-12-31,true,CRM_SFDC,2026-01-11T09:44:31Z

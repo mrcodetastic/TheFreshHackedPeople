@@ -1,0 +1,3 @@
+employee_id,employment_status_id,emp_num,work_email_txt,hire_dt,termination_dt,payroll_entity_cd,primary_loc_id,manager_emp_id,updated_ts_utc
+9041,1,E009041,sarah[redacted].au,2020-02-10,NULL,AU_RETAIL_PTY,1104,8102,2026-07-01T00:00:00Z
+9042,1,E009042,dan[redacted].au,2023-08-14,NULL,AU_RETAIL_PTY,3102,8105,2026-07-01T00:00:00Z

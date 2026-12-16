@@ -1,0 +1,3 @@
+pet_id,species_id,breed_id,owner_ref,pet_name,dob_dt,sex_cd,desexed_flg,microchip_num,weight_kg,status_cd
+51001,1,101,14001,Banjo,2021-09-12,M,true,956000014829104,24.50,ACTIVE
+51002,2,204,14002,Mochi,2023-04-03,F,true,956000015920381,4.10,ACTIVE

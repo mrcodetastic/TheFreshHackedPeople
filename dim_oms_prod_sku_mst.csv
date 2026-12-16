@@ -1,0 +1,3 @@
+product_id,category_id,sku_cd,gtin_ean13,product_name,brand_name,unit_of_measure,weight_g,base_price_aud,gst_free_flg,is_active_flg
+501921,12,SKU-MLK-2L,9300633120412,Full Cream Milk 2L,Dairy Farmers,EA,2060,4.50,true,true
+501922,18,SKU-COF-500,9310055519201,Melbourne Roast Beans 500g,Vittoria,EA,500,14.00,false,true

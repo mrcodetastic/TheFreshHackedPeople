@@ -1,0 +1,5 @@
+status_id,status_cd,status_desc,is_cancellable_flg,is_final_flg,display_order_num
+1,PLACED,Order Received,true,false,1
+2,PICKING,Being Picked in Store/CFC,false,false,2
+3,DISPATCHED,Out for Delivery,false,false,3
+4,DELIVERED,Delivered to Customer,false,true,4

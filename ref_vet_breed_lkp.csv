@@ -1,0 +1,3 @@
+breed_id,species_ref,breed_cd,breed_name,size_class_cd,avg_lifespan_yrs
+101,1,AUS_KELPIE,Australian Kelpie,MEDIUM,13
+204,2,RAGDOLL,Ragdoll,MEDIUM,15

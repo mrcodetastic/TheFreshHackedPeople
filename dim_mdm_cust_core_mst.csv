@@ -1,0 +1,2 @@
+customer_id,cust_uuid,src_sys_cd,cust_type_cd,status_id,primary_brand_cd,home_store_id,onboarding_channel_cd,is_vip_flg,is_staff_flg,created_ts_utc,updated_ts_utc,created_by_usr,rec_ver_num
+removed,removed,removed,removed,removed,removed,removed,removed,removed,removed,removed,removed,removed,removed

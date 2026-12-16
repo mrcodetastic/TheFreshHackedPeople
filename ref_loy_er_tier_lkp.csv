@@ -1,0 +1,3 @@
+tier_id,tier_cd,tier_name,min_annual_spend_aud,earn_multiplier_num,monthly_fee_aud,perk_summary_txt,is_active_flg
+1,BASE,Standard Member,0.00,1.00,0.00,1 pt per $1 spent,true
+2,EXTRA,Everyday Extra,0.00,2.00,7.00,2x points + 10% off monthly shop,true

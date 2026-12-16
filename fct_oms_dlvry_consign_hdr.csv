@@ -1,0 +1,3 @@
+delivery_id,order_id,status_id,carrier_cd,service_lvl_cd,window_start_utc,window_end_utc,dispatched_ts_utc,delivered_ts_utc,atl_allowed_flg,pod_photo_ref
+710291,8849201,4,FLEET_DIRECT,NEXT_DAY_AM,2026-12-09T21:00:00Z,2026-12-09T23:00:00Z,2026-12-09T20:45:00Z,2026-12-09T21:38:12Z,true,pod-syd-8849201.jpg
+710292,8849202,3,FLEET_DIRECT,SAME_DAY_PM,2026-12-16T05:00:00Z,2026-12-16T08:00:00Z,2026-12-16T04:40:00Z,NULL,false,NULL

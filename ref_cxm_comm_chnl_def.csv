@@ -1,0 +1,4 @@
+channel_id,channel_cd,channel_name,provider_cd,is_realtime_flg,is_active_flg
+1,WEB_CHAT,Web Live Chat,GENESYS,true,true
+2,MOBILE_PUSH,iOS/Android Push,BRAZE,true,true
+3,EMAIL_SMTP,Transactional/Marketing Email,SFMC,false,true

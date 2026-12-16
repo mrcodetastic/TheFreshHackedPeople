@@ -1,0 +1,1 @@
+consultation_id,pet_id,practice_id,consult_ts_utc,vet_reg_num,consult_type_cd,chief_complaint_txt,total_fee_aud,follow_up_dt

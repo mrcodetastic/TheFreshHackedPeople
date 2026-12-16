@@ -1,0 +1,2 @@
+deletion_id,template_id,deletion_reason_cd,deleted_ts_utc,deletion_method_cd,verified_by_sys,audit_cert_hash
+330101,900102,CONSENT_WITHDRAWN,2026-09-14T03:05:11Z,CRYPTO_SHRED,VAULT_PURGE_JOB,5e884898da28047151d0e56f

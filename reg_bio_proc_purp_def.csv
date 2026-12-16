@@ -1,0 +1,3 @@
+purpose_id,purpose_cd,purpose_desc,legal_basis_cd,dpia_ref_num,oaics_notified_flg,is_active_flg
+1,LOSS_PREV_PILOT,High-Risk Store Loss Prevention Pilot,CONSENT_EXPLICIT,DPIA-2025-014,true,false
+2,STAFF_ACCESS_BIO,Secure Data Centre Biometric Entry,EMPLOYMENT_CONSENT,DPIA-2025-022,true,true

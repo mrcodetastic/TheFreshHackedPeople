@@ -1,0 +1,3 @@
+processor_id,processor_cd,vendor_legal_name,abn_num,hosting_region_cd,iso27001_cert_flg,risk_tier_cd,status_cd
+301,SFDC_AU,Salesforce Australia Pty Ltd,91109182989,ap-southeast-2,true,TIER_1,ACTIVE
+302,AUSPOST_DIG,Australian Postal Corporation,28864970579,ap-southeast-2,true,TIER_1,ACTIVE

@@ -1,0 +1,3 @@
+audit_id,principal_id,dataset_name,query_type_cd,rows_returned_cnt,executed_ts_utc,client_app_cd,approval_ticket_num
+8801921,SVC_BI_REPORT,mdm_prd.dim_mdm_geo_addr_std,SELECT,12400,2026-12-16T04:00:00Z,TABLEAU_AU,CHG-2026-11042
+8801922,EMP_9042,sec_prd.aud_sec_inc_resp_reg,SELECT,14,2026-12-16T05:12:19Z,DBEAVER_ENT,INC-2026-00419

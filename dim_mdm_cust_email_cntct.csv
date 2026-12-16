@@ -1,0 +1,3 @@
+email_id,customer_id,contact_type_id,email_addr_txt,email_domain_txt,is_primary_flg,is_verified_flg,verified_ts_utc,bounce_cnt,is_deliverable_flg,eff_from_ts,updated_ts_utc
+3100441,44019283,1,[redacted],bigpond.com,true,true,2021-03-14T01:09:12Z,0,true,2021-03-14T01:05:11Z,2025-08-19T04:12:09Z
+3100442,44019284,1,[redacted]optusnet.com.au,optusnet.com.au,true,true,2022-11-02T06:25:01Z,0,true,2022-11-02T06:22:19Z,2026-01-11T09:44:31Z

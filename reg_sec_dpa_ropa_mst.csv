@@ -1,0 +1,3 @@
+processing_id,activity_cd,activity_name,business_owner_cd,data_categories_txt,cross_border_flg,last_reviewed_dt,status_cd
+1001,PROC_LOYALTY,Everyday Rewards Analytics & Points,LOYALTY_BU,"Contact, Transaction, Preferences",false,2026-06-01,APPROVED
+1002,PROC_ECOM_FULFIL,Online Grocery Order Fulfilment,ECOM_OPS,"Contact, Address, Payment Token",false,2026-06-01,APPROVED

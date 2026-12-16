@@ -1,0 +1,3 @@
+order_id,customer_ref,status_id,order_num,order_ts_utc,channel_cd,currency_cd,subtotal_aud,gst_amt_aud,delivery_fee_aud,total_amt_aud,fulfilment_loc_id,payment_method_cd
+8849201,44019283,4,ORD-AU-8849201,2026-12-09T20:14:22Z,APP_IOS,AUD,164.50,8.40,0.00,172.90,1104,VISA_TOKEN
+8849202,44019284,3,ORD-AU-8849202,2026-12-15T22:05:11Z,WEB_AU,AUD,92.20,4.10,9.00,105.30,3102,APPLE_PAY

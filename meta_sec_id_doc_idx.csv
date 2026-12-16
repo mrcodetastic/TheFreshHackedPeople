@@ -1,0 +1,2 @@
+document_id,customer_ref,doc_type_cd,issuing_state_cd,expiry_dt,doc_num_hash,verified_flg,purge_after_dt
+610291,[redacted],NSW_DRIVER_LIC,NSW,[redacted],2c26b46b68ffc68ff99b453c,true,2030-05-10

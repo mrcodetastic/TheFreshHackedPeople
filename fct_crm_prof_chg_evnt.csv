@@ -1,0 +1,3 @@
+event_id,profile_version_id,event_type_cd,field_changed_txt,old_val_masked,new_val_masked,event_ts_utc,actor_sys_cd,correlation_uuid
+7192011,4019281,ATTR_UPDATE,postcode,2022,2010,2025-09-01T00:00:12Z,WEB_PORTAL,7c9e6679-7425-40de-944b-e07fc1f90ae7
+7192012,4019282,ATTR_UPDATE,pref_sub_allow,true,false,2025-11-18T09:05:22Z,WEB_PORTAL,550e8400-e29b-41d4-a716-446655440000

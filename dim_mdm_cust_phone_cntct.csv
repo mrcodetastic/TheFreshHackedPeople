@@ -1,0 +1,1 @@
+phone_id,customer_id,contact_type_id,country_dial_cd,e164_phone_num,national_fmt_num,line_type_cd,carrier_name,is_primary_flg,sms_capable_flg,is_verified_flg,updated_ts_utc

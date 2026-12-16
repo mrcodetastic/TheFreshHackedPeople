@@ -1,0 +1,3 @@
+metadata_id,template_id,model_ver_cd,vector_dim_num,enrolment_quality_score,retention_policy_ref,scheduled_purge_dt,updated_ts_utc
+500101,900101,FACE_EMB_v4.2,512,0.982,1,2027-03-01,2025-03-01T00:02:00Z
+500102,900102,FACE_EMB_v4.2,512,0.971,1,2026-09-14,2026-09-14T03:05:00Z

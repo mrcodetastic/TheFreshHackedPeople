@@ -1,0 +1,3 @@
+category_id,category_cd,category_name,parent_cat_id,dept_cd,temp_zone_cd,is_active_flg
+12,DAIRY_MILK,Fresh Milk & Cream,1,CHILLED,CHILLED_4C,true
+18,PANTRY_COF,Coffee & Tea,2,GROCERY,AMBIENT,true

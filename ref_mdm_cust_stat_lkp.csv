@@ -1,0 +1,4 @@
+status_id,status_cd,status_desc,allow_login_flg,allow_transact_flg,is_terminal_flg,created_ts_utc
+10,ACTIVE,Active Customer Account,true,true,false,2019-01-01T00:00:00Z
+20,SUSPENDED,Temporarily Suspended Pending Review,false,false,false,2019-01-01T00:00:00Z
+90,CLOSED_REQ,Closed at Customer Request,false,false,true,2019-01-01T00:00:00Z

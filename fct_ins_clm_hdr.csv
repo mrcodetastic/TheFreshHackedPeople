@@ -1,0 +1,3 @@
+claim_id,policy_id,claim_status_id,claim_num,incident_dt,lodged_ts_utc,claimed_amt_aud,approved_amt_aud,excess_applied_aud,incident_suburb,incident_state_cd
+720011,610091,3,CLM-2026-44109,2026-08-19,2026-08-20T01:15:00Z,3420.00,2670.00,750.00,Bondi Junction,NSW
+720012,610092,2,CLM-2026-51902,2026-12-08,2026-12-09T04:30:00Z,640.00,NULL,250.00,Fitzroy,VIC

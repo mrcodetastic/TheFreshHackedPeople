@@ -1,0 +1,3 @@
+model_id,system_id,model_name,version_tag,training_dataset_ref,nist_frvt_ref,deployed_ts_utc,status_cd
+201,10,FaceMatch-AU-Core,v4.2.1,DS_BALANCED_2025,FRVT_2025_Q1,2025-02-01T00:00:00Z,PRODUCTION
+202,11,FaceMatch-Eval,v4.3.0-rc1,DS_BALANCED_2026,PENDING,2026-06-01T00:00:00Z,RETIRED

@@ -1,0 +1,3 @@
+insurance_customer_id,customer_ref,ins_client_num,risk_profile_cd,broker_channel_cd,kyc_verified_flg,created_ts_utc,updated_ts_utc
+310041,44019283,INS-AU-774102,STANDARD,DIRECT_WEB,true,2023-04-12T03:11:00Z,2026-04-12T00:00:01Z
+310042,44019284,INS-AU-774103,LOW_RISK,DIRECT_APP,true,2024-09-01T05:22:00Z,2026-09-01T00:00:01Z

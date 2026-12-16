@@ -1,0 +1,5 @@
+status_id,status_cd,status_desc,customer_visible_txt,is_exception_flg
+1,SCHEDULED,Delivery Scheduled,Scheduled,false
+2,LOADED,Loaded onto Van,Packing Complete,false
+3,IN_TRANSIT,Driver En Route,On the Way,false
+4,DELIVERED,Completed,Delivered,false

@@ -1,0 +1,3 @@
+capture_event_id,system_id,capture_ts_utc,device_serial_num,location_cd,quality_score,liveness_passed_flg,match_outcome_cd
+771021,10,2026-12-16T00:04:12Z,CAM-SYD-DC-04,SYD_DC_NORTH,0.964,true,MATCH_VERIFIED
+771022,10,2026-12-16T01:12:49Z,CAM-SYD-DC-04,SYD_DC_NORTH,0.891,true,MATCH_VERIFIED

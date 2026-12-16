@@ -1,0 +1,3 @@
+history_id,member_id,tier_id,prev_tier_id,change_reason_cd,eff_from_ts,eff_to_ts,billing_cycle_cd,created_ts_utc
+441092,20048192,2,1,SUB_UPGRADE,2024-03-01T00:00:00Z,9999-12-31T23:59:59Z,ANNUAL,2024-03-01T00:01:12Z
+441093,20048193,1,NULL,NEW_ENROL,2022-11-02T06:30:00Z,9999-12-31T23:59:59Z,NONE,2022-11-02T06:30:00Z

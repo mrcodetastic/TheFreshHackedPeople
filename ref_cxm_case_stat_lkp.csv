@@ -1,0 +1,4 @@
+status_id,status_cd,status_desc,is_closed_flg,sla_clock_paused_flg,display_order_num
+1,NEW,Newly Logged Case,false,false,1
+2,IN_PROGRESS,Assigned to Support Agent,false,false,2
+3,RESOLVED,Resolved and Confirmed,true,true,3

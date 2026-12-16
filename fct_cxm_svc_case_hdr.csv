@@ -1,0 +1,3 @@
+case_id,status_id,case_num,customer_ref,order_ref,priority_cd,category_cd,subcategory_cd,opened_ts_utc,closed_ts_utc,assigned_queue_cd,csat_score
+440192,3,CS-2026-884102,44019283,ORD-8849201,MEDIUM,DELIVERY,MISSING_ITEM,2026-12-10T02:15:00Z,2026-12-10T02:21:00Z,NSW_ONLINE_SUP,5
+440193,2,CS-2026-885910,44019284,ORD-8849202,LOW,LOYALTY,POINTS_QUERY,2026-12-15T04:10:00Z,NULL,VIC_LOYALTY_SUP,NULL

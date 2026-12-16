@@ -1,0 +1,3 @@
+policy_id,policy_cd,max_retention_days,trigger_event_cd,auto_purge_flg,legal_review_dt,approved_by_role
+1,BIO_RET_STAFF,730,CONSENT_WITHDRAWN_OR_TERM,true,2026-01-15,CHIEF_PRIVACY_OFFICER
+2,BIO_RET_CAP_LOG,90,CAPTURE_DATE,true,2026-01-15,CHIEF_PRIVACY_OFFICER

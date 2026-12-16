@@ -1,0 +1,3 @@
+preference_id,member_id,ereceipt_only_flg,boost_auto_optin_flg,fuel_voucher_pref_cd,preferred_day_cd,dietary_tag_cd,updated_ts_utc
+330182,20048192,true,true,AMPOL_4C,SAT,NONE,2026-08-10T02:14:00Z
+330183,20048193,true,false,NONE,SUN,VEGETARIAN,2026-09-22T05:30:11Z

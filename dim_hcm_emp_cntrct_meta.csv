@@ -1,0 +1,3 @@
+contract_id,employee_id,contract_type_cd,start_dt,end_dt,notice_period_wks,probation_end_dt,super_fund_usi,signed_ts_utc
+80191,9041,PERMANENT_FT,2020-02-10,NULL,4,2020-08-10,STA0100AU,2020-01-24T03:15:00Z
+80192,9042,PERMANENT_FT,2023-08-14,NULL,4,2024-02-14,ART0100AU,2023-07-28T06:40:00Z

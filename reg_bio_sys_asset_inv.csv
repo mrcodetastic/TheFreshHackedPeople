@@ -1,0 +1,3 @@
+system_id,system_cd,system_name,vendor_name,deployment_env_cd,data_residency_cd,owner_emp_ref,status_cd
+10,BIO_DC_SYD,Sydney DC Biometric Gate,BioAccess AU,PROD_AU_EAST,AU_SYD,9042,ACTIVE
+11,BIO_LAB_TEST,Biometric Evaluation Sandbox,Internal R&D,NONPROD_AU,AU_SYD,9042,DECOMMISSIONED
